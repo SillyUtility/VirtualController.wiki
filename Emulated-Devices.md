@@ -1,0 +1,41 @@
+
+
+
+
+| Device Name                    | Progress | Virtual Device Name             |
+|:-------------------------------|:---------|:--------------------------------|
+| NES Controller                 | 75%      | 9ES Controller                  |
+| Apple Pippin                   | Planned  | Pip                             |
+| Atari 2600 CX40 Joystick       | Planned  | Alfa 2600 Joystick              |
+| Atari 2600 CX30 Paddle         | Planned  | Alfa 2600 Paddle                |
+| Atari 5200 Controller          | Planned  | Alfa 5200 Controller            |
+| Atari 5200 Pro-Line Trak-Ball  | Likely   | Alfa 5200 Pro-Line Trak-Ball    |
+| Atari 7800 Pro-Line Joystick   | Planned  | Alfa 7800 Pro-Line Joystick     |
+| Atari Jaguar PowerPad          | Planned  | Alfa Juliett PowerPad           |
+| Atari Jaguar Pro Controller    | Planned  | Alfa Juliette Pro Controller    |
+| Atari Lynx                     | Planned  | Alfa Lima                       |
+| ColecoVision Hand Controller   | Planned  | CharlieVictor Hand Controller   |
+| ColecoVision Roller Controller | Likely   | CharlieVictor Roller Controller |
+| GameBoy                        | Planned  | GolfBravo                       |
+| GameBoy Advance                | Planned  | GolfBravo Advance               |
+| GameGear                       | Planned  | GolfGear                        |
+| GameCube                       | Unlikely |                                 |
+| Intellivision                  | Planned  | Indiavision                     |
+| NeoGeo                         | Planned  | NovemberGolf                    |
+| NeoGeo Pocket                  | Planned  | NovemberGolf Pocket             |
+| Nintendo 64                    | Unlikely | Nine 64                         |
+| Nintendo DS                    | Likely   | Nine DS                         |
+| Odyssey Controller             | Unlikely | Oscar Controller                |
+| Odyssey2 Controller            | Planned  | Oscar2 Controller               |
+| PC-FX Controller               | Likely   | ?                               |
+| SG-1000                        | Planned  | ?                               |
+| Sega Genesis                   | Planned  | Sierra Golf                     |
+| Sega Master System             | Planned  | Sierra Mike System              |
+| Sega Saturn                    | Planned  | Sierra Jupiter                  |
+| PSP                            | Unlikely |                                 |
+| PlayStation                    | Unlikely |                                 |
+| Dual Shock                     | Unlikely |                                 |
+| SNES                           | Planned  | S9ES                            |
+| TurboGrafx-16                  | Planned  | TangoGolf-16                    |
+| Vectrex                        | Planned  | Victrex                         |
+| Virtual Boy                    | Planned  | Victor Bravo                    |
