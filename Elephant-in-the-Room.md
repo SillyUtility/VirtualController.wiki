@@ -1,3 +1,5 @@
+![Elephant-Side-FullBody](https://github.com/user-attachments/assets/53712f05-4758-4fb0-ba51-5c9bbac22a46)
+
 Over the years, I have learned the best way to build a project is to release early and release often. My instinct and impulses are to disappear and emerge after a few months with a completed project that blows people away, but that doesn’t work. To build a successful project, you have to play the game. Release early, release often, get feedback, and build a community—that’s the game.
 
 The nature of this project, being for Apple platforms, throws a wrench in the release-early-release-often ethos. Having to build a device driver for the project nukes the ethos from orbit. 
