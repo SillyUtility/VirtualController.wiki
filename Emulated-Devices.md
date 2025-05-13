@@ -38,3 +38,5 @@ This is a list of nearly every retro game controller. Most retro game controller
 | TurboGrafx-16                  | Planned  | TangoGolf-16                    |
 | Vectrex                        | Planned  | Victrex                         |
 | Virtual Boy                    | Planned  | Victor Bravo                    |
+
+Devices marked "unlikely" mean the device has too many buttons or buttons placed in areas that wouldn't easily map to a two-dimensional phone touchscreen. If I come up with a clever way of emulating the devices, they will be included.
