@@ -22,3 +22,7 @@ Star and share the repo https://github.com/SillyUtility/VirtualController or joi
 # Money:
 
 As with any open source project, funding in any amount is always appreciated and immensely helpful.
+
+- https://github.com/sponsors/SillyUtility
+- https://patreon.com/haltingproblems
+- https://buymeacoffee.com/haltingproblems
