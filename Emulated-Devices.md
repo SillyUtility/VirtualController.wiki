@@ -24,8 +24,8 @@ This is a list of nearly every retro game controller. Most retro game controller
 | NeoGeo Pocket                  | Planned  | NovemberGolf Pocket             |
 | Nintendo 64                    | Unlikely | Nine 64                         |
 | Nintendo DS                    | Likely   | Nine DS                         |
-| Odyssey Controller             | Unlikely | Oscar Controller                |
-| Odyssey2 Controller            | Planned  | Oscar2 Controller               |
+| Odyssey Controller             | Unlikely |                |
+| Odyssey<sup>2</sup> Controller            | Planned  | Oscar<sup>2</sup> Controller               |
 | PC-FX Controller               | Likely   | ?                               |
 | SG-1000                        | Planned  | ?                               |
 | Sega Genesis                   | Planned  | Sierra Golf                     |
