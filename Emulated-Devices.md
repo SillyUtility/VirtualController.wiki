@@ -1,7 +1,7 @@
 This is a list of nearly every retro game controller. Most retro game controllers will be supported. Real-world device names are in the first column, progress in the second column, and lastly, the name given to the device within this project is in the final column. If you don't see a game controller device you expect please open an issue in the GitHub issue tracker.
 
 
-| Device Name                    | Progress | Virtual Device Name             |
+| Device Name                    | Progress | Virtual Device Name<sup>*</sup>             |
 |:-------------------------------|:---------|:--------------------------------|
 | NES Controller                 | 75%      | 9ES Controller                  |
 | Apple Pippin                   | Planned  | Pip                             |
@@ -38,5 +38,7 @@ This is a list of nearly every retro game controller. Most retro game controller
 | TurboGrafx-16                  | Planned  | TangoGolf-16                    |
 | Vectrex                        | Planned  | Victrex                         |
 | Virtual Boy                    | Planned  | Victor Bravo                    |
+
+<sup>\*</sup> _names likely to change_
 
 Devices marked "unlikely" mean the device has too many buttons or buttons placed in areas that wouldn't easily map to a two-dimensional phone touchscreen. If I come up with a clever way of emulating the devices, they will be included.
