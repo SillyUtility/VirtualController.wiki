@@ -7,4 +7,4 @@
 
 While, not specifically a goal of the project. The project will make old iPhones useful. Every old iPhone is potentially a new retro game controller. That's why the controller app is specifically designed to run on the oldest devices you still have in some shoebox somewhere.
 
-See the minimum requirements and minimum supported Apple devices page.
+See the [minimum requirements and minimum supported Apple devices page.](https://github.com/SillyUtility/VirtualController/wiki/Minimum-Requirements)
