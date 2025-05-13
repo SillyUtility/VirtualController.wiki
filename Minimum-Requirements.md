@@ -5,7 +5,7 @@
 * iPhone 5s+
 * iPod touch (6th gen)+
 
-Possible but not supported: iPad Air (1st gen)+, iPad (5th gen)+, iPad mini 2+, iPad Pro+
+Possible: iPad Air (1st gen)+, iPad (5th gen)+, iPad mini 2+, iPad Pro+
 
 # Mac Driver
 **OS:** macOS 10.15+
