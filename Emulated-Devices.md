@@ -1,5 +1,4 @@
-
-
+This is a list of nearly every retro game controller. Most retro game controllers will be supported. Real-world device names are in the first column, progress in the second column, and lastly, the name given to the device within this project is in the final column. If you don't see a game controller device you expect please open an issue in the GitHub issue tracker.
 
 
 | Device Name                    | Progress | Virtual Device Name             |
