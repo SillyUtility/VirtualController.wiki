@@ -1,4 +1,4 @@
-Welcome to the VirtualController wiki!
+# Welcome to the VirtualController wiki!
 
 ![excitebike-loop_small_256](https://github.com/user-attachments/assets/c57802ec-74da-4960-9714-bf2e4ace8f07)
 
