@@ -2,7 +2,7 @@ Successful open source projects have a large network of users and a community of
 
 At this stage, the project needs visibility and a community of potential users. To help the project, follow me on social media, repost, reply, like, subscribe, and share.
 
-# Follow me:
+# Follow me
 
 * https://bsky.app/profile/haltingproblems.bsky.social
 * https://github.com/eddieh
@@ -15,11 +15,11 @@ At this stage, the project needs visibility and a community of potential users. 
 * https://www.instagram.com/haltingproblems/
 * https://www.threads.com/@haltingproblems
 
-# GitHub:
+# GitHub
 
 Star and share the repo https://github.com/SillyUtility/VirtualController or join the discussion to help shape the project https://github.com/SillyUtility/VirtualController/discussions
 
-# Money:
+# Money
 
 As with any open source project, funding in any amount is always appreciated and immensely helpful.
 
