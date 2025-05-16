@@ -7,4 +7,6 @@ This project is an iPhone app that emulates retro game controllers and a device 
 Virtual Controller is a work in progress. The controller app will eventually be available on the iOS App Store, and the driver will eventually be available on the Mac App Store.
 
 
-As I develop Virtual Controller, [here's how you can help me.](https://github.com/SillyUtility/VirtualController/wiki/How-you-can-help)
+**As I develop Virtual Controller, [here's how you can help me.](https://github.com/SillyUtility/VirtualController/wiki/How-you-can-help)**
+
+![iphone-with-bezel-small](https://github.com/user-attachments/assets/909faa36-20eb-4e3d-a8af-736e73b2c5d8)
