@@ -15,14 +15,14 @@ Virtual Controller is a work in progress. The controller app will eventually be 
 
 **Virtual Controller playing Dr Mario**
 
-[![YouTube Video of Virtual Controller playing Dr Mario](https://i9.ytimg.com/vi/Pz2wtaxtfI0/mqdefault.jpg?sqp=CPybn8EG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEMgSChyMA8=&rs=AOn4CLCk79yUKgvPG1QITsgwA9rKScxkAQ)](https://youtu.be/Pz2wtaxtfI0)
+[![YouTube Video of Virtual Controller playing Dr Mario](http://img.youtube.com/vi/Pz2wtaxtfI0/0.jpg)](https://youtu.be/Pz2wtaxtfI0)
 
 **Virtual Controller playing Dragon Warrior**
 
-[![YouTube Video of Virtual Controller playing Dragon Warrior](https://i9.ytimg.com/vi/pELYlVdlatY/mqdefault.jpg?sqp=CPybn8EG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGD8gSShyMA8=&rs=AOn4CLDBz5DYv51cmRsjSAtYw6VwdorQ0w)](https://youtu.be/pELYlVdlatY)
+[![YouTube Video of Virtual Controller playing Dragon Warrior](http://img.youtube.com/vi/pELYlVdlatY/0.jpg)](https://youtu.be/pELYlVdlatY)
 
 **Full Demo Video**
 
 This covers the first launch of the Mac app, installing the driver, launching the controller app on an iPhone, and playing Dr Mario & Dragon Warrior.
 
-[![YouTube Video of Virtual Controller playing Dr Mario](https://i9.ytimg.com/vi/al7L_lR3O9g/mqdefault.jpg?sqp=CPybn8EG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEEgTCh_MA8=&rs=AOn4CLC3zSDRtETvynnFWwpGG_lKSkMviw)](https://youtu.be/al7L_lR3O9g)
+[![YouTube Video of Virtual Controller playing Dr Mario](http://img.youtube.com/vi/al7L_lR3O9g/0.jpg)](https://youtu.be/al7L_lR3O9g)
